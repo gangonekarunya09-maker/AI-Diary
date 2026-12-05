@@ -1,0 +1,8 @@
+PySide6>=6.8,<7
+faster-whisper>=1.1,<2
+sounddevice>=0.5,<1
+onnxruntime>=1.20,<2
+fastembed>=0.4,<1
+numpy>=1.26,<3
+requests>=2.32,<3
+pytest>=8,<10
